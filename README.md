@@ -1,22 +1,22 @@
 <div align="center">
 
-![Intro](./assets/hero.svg?v=1)
+![Intro](./hero.svg?v=1)
 
 <br/>
 
-![About](./assets/about-life.svg?v=1)
+![About](./about-life.svg?v=1)
 
 <br/>
 
-![Stack](./assets/stack.svg?v=1)
+![Stack](./stack.svg?v=1)
 
 <br/>
 
-![ID](./assets/id-dashboard.svg?v=1)
+![ID](./id-dashboard.svg?v=1)
 
 <br/>
 
-![Connect](./assets/connect.svg?v=1)
+![Connect](./connect.svg?v=1)
 
 </div>
 
