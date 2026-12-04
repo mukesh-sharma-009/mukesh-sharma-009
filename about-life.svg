@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ab-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2bd9ff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#ff4f8b" stop-opacity="0.75"/>
+    </linearGradient>
+    <style>
+      .ab-bg { fill: #0b0a17; }
+      .ab-card { fill: #121026; stroke: #252247; stroke-width: 1.5; }
+      .ab-sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+      .ab-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="840" height="310" rx="20" class="ab-bg"/>
+  <rect x="1" y="1" width="838" height="308" rx="19" fill="none" stroke="url(#ab-border)" stroke-width="2"/>
+
+  <!-- Left Card: 4 Core Domains -->
+  <rect x="24" y="24" width="420" height="262" rx="14" class="ab-card"/>
+  <text x="44" y="54" class="ab-mono" font-size="12" font-weight="700" fill="#2bd9ff" letter-spacing="1.5">ENGINEERING &amp; SECURITY DOMAINS</text>
+
+  <g transform="translate(44, 74)">
+    <rect width="380" height="42" rx="8" fill="#181533"/>
+    <circle cx="18" cy="21" r="5" fill="#2bd9ff"/>
+    <text x="34" y="26" class="ab-sans" font-size="13.5" font-weight="600" fill="#f4f6fb">Full-Stack Web Apps &amp; Offline-First PWAs</text>
+  </g>
+  <g transform="translate(44, 124)">
+    <rect width="380" height="42" rx="8" fill="#181533"/>
+    <circle cx="18" cy="21" r="5" fill="#ff4f8b"/>
+    <text x="34" y="26" class="ab-sans" font-size="13.5" font-weight="600" fill="#f4f6fb">Network Security, RBAC Auth &amp; Cyber Hygiene</text>
+  </g>
+  <g transform="translate(44, 174)">
+    <rect width="380" height="42" rx="8" fill="#181533"/>
+    <circle cx="18" cy="21" r="5" fill="#2bd9ff"/>
+    <text x="34" y="26" class="ab-sans" font-size="13.5" font-weight="600" fill="#f4f6fb">Cloudflare AI Workers, Voice &amp; Chat Copilots</text>
+  </g>
+  <g transform="translate(44, 224)">
+    <rect width="380" height="42" rx="8" fill="#181533"/>
+    <circle cx="18" cy="21" r="5" fill="#ff4f8b"/>
+    <text x="34" y="26" class="ab-sans" font-size="13.5" font-weight="600" fill="#f4f6fb">Python Scripting &amp; Playwright E2E Testing</text>
+  </g>
+
+  <!-- Right Card: 3-Slide Interests & Mindset Carousel -->
+  <rect x="462" y="24" width="354" height="262" rx="14" class="ab-card"/>
+  <text x="482" y="54" class="ab-mono" font-size="12" font-weight="700" fill="#ff4f8b" letter-spacing="1.5">FOCUS &amp; LIFESTYLE // 009</text>
+
+  <!-- Progress Segments -->
+  <rect x="482" y="68" width="98" height="4" rx="2" fill="#252247"/>
+  <rect x="482" y="68" width="98" height="4" rx="2" fill="#2bd9ff">
+    <animate attributeName="opacity" values="1;1;0.25;0.25;0.25;0.25;1" keyTimes="0;0.31;0.33;0.64;0.66;0.98;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="590" y="68" width="98" height="4" rx="2" fill="#252247"/>
+  <rect x="590" y="68" width="98" height="4" rx="2" fill="#ff4f8b" opacity="0.25">
+    <animate attributeName="opacity" values="0.25;0.25;1;1;0.25;0.25;0.25" keyTimes="0;0.31;0.33;0.64;0.66;0.98;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="698" y="68" width="98" height="4" rx="2" fill="#252247"/>
+  <rect x="698" y="68" width="98" height="4" rx="2" fill="#2bd9ff" opacity="0.25">
+    <animate attributeName="opacity" values="0.25;0.25;0.25;0.25;1;1;0.25" keyTimes="0;0.31;0.33;0.64;0.66;0.98;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Slide 1 -->
+  <g>
+    <animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;0.31;0.33;0.64;0.66;0.98;1" dur="12s" repeatCount="indefinite"/>
+    <text x="482" y="116" class="ab-sans" font-size="22" font-weight="800" fill="#f4f6fb">Cybersecurity &amp; Defense</text>
+    <text x="482" y="148" class="ab-sans" font-size="13.5" fill="#a9b1d6">Certified in Network Security Engineering.</text>
+    <text x="482" y="170" class="ab-sans" font-size="13.5" fill="#a9b1d6">Exploring ethical hacking fundamentals,</text>
+    <text x="482" y="192" class="ab-sans" font-size="13.5" fill="#a9b1d6">OTP/CAPTCHA verification &amp; API hardening.</text>
+    <text x="482" y="254" class="ab-mono" font-size="11" fill="#2bd9ff">01 / 03 — SECURITY MINDSET</text>
+  </g>
+
+  <!-- Slide 2 -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.31;0.33;0.64;0.66;0.98;1" dur="12s" repeatCount="indefinite"/>
+    <text x="482" y="116" class="ab-sans" font-size="22" font-weight="800" fill="#f4f6fb">5:00 AM Park Runs</text>
+    <text x="482" y="148" class="ab-sans" font-size="13.5" fill="#a9b1d6">Consistent daily morning running and</text>
+    <text x="482" y="170" class="ab-sans" font-size="13.5" fill="#a9b1d6">outdoor fitness before deep coding</text>
+    <text x="482" y="192" class="ab-sans" font-size="13.5" fill="#a9b1d6">sessions and PCM academic studies.</text>
+    <text x="482" y="254" class="ab-mono" font-size="11" fill="#ff4f8b">02 / 03 — DAILY DISCIPLINE</text>
+  </g>
+
+  <!-- Slide 3 -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;0.31;0.33;0.64;0.66;0.98;1" dur="12s" repeatCount="indefinite"/>
+    <text x="482" y="116" class="ab-sans" font-size="22" font-weight="800" fill="#f4f6fb">EdTech &amp; AI Products</text>
+    <text x="482" y="148" class="ab-sans" font-size="13.5" fill="#a9b1d6">Building StudyVanta &amp; super-jarvis to</text>
+    <text x="482" y="170" class="ab-sans" font-size="13.5" fill="#a9b1d6">make learning tools faster, accessible,</text>
+    <text x="482" y="192" class="ab-sans" font-size="13.5" fill="#a9b1d6">and intelligent for students across India.</text>
+    <text x="482" y="254" class="ab-mono" font-size="11" fill="#2bd9ff">03 / 03 — PRODUCT ENGINEERING</text>
+  </g>
+</svg>

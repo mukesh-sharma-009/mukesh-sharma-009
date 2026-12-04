@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 350" width="100%" height="100%">
+  <defs>
+    <linearGradient id="st-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2bd9ff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#ff4f8b" stop-opacity="0.75"/>
+    </linearGradient>
+    <style>
+      .st-bg { fill: #0b0a17; }
+      .st-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .st-pulse { animation: stPulse 4s ease-in-out infinite; }
+      @keyframes stPulse { 0%, 100% { opacity: 0.88; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="840" height="350" rx="20" class="st-bg"/>
+  <rect x="1" y="1" width="838" height="348" rx="19" fill="none" stroke="url(#st-border)" stroke-width="2"/>
+
+  <text x="420" y="38" text-anchor="middle" class="st-mono" font-size="12" font-weight="700" fill="#2bd9ff" letter-spacing="2">TECHNICAL ARSENAL &amp; SECURITY TOOLKIT</text>
+
+  <!-- Tilted Elliptical Orbits -->
+  <g transform="translate(420, 132)">
+    <ellipse cx="0" cy="0" rx="300" ry="54" fill="none" stroke="#2bd9ff" stroke-opacity="0.32" stroke-width="1.5" transform="rotate(-7)"/>
+    <ellipse cx="0" cy="0" rx="300" ry="54" fill="none" stroke="#ff4f8b" stroke-opacity="0.32" stroke-width="1.5" transform="rotate(7)"/>
+    <ellipse cx="0" cy="0" rx="200" ry="38" fill="none" stroke="#f4f6fb" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="6 6"/>
+
+    <!-- Center Core -->
+    <circle cx="0" cy="0" r="32" fill="#14122b" stroke="#2bd9ff" stroke-width="2"/>
+    <text x="0" y="5" text-anchor="middle" class="st-mono" font-size="12" font-weight="800" fill="#f4f6fb">CORE</text>
+
+    <!-- Orbiting Primary Nodes -->
+    <g class="st-pulse">
+      <rect x="-275" y="-28" width="94" height="28" rx="14" fill="#161330" stroke="#2bd9ff" stroke-width="1.5"/>
+      <text x="-228" y="-10" text-anchor="middle" class="st-mono" font-size="11" font-weight="700" fill="#f4f6fb">JavaScript</text>
+
+      <rect x="180" y="-28" width="88" height="28" rx="14" fill="#161330" stroke="#ff4f8b" stroke-width="1.5"/>
+      <text x="224" y="-10" text-anchor="middle" class="st-mono" font-size="11" font-weight="700" fill="#f4f6fb">Node.js</text>
+
+      <rect x="-255" y="20" width="88" height="28" rx="14" fill="#161330" stroke="#ff4f8b" stroke-width="1.5"/>
+      <text x="-211" y="38" text-anchor="middle" class="st-mono" font-size="11" font-weight="700" fill="#f4f6fb">Python</text>
+
+      <rect x="160" y="20" width="102" height="28" rx="14" fill="#161330" stroke="#2bd9ff" stroke-width="1.5"/>
+      <text x="211" y="38" text-anchor="middle" class="st-mono" font-size="11" font-weight="700" fill="#f4f6fb">Cloudflare</text>
+
+      <rect x="-56" y="-68" width="112" height="26" rx="13" fill="#161330" stroke="#2bd9ff" stroke-width="1.5"/>
+      <text x="0" y="-51" text-anchor="middle" class="st-mono" font-size="11" font-weight="700" fill="#2bd9ff">Network Sec</text>
+
+      <rect x="-52" y="44" width="104" height="26" rx="13" fill="#161330" stroke="#ff4f8b" stroke-width="1.5"/>
+      <text x="0" y="61" text-anchor="middle" class="st-mono" font-size="11" font-weight="700" fill="#ff4f8b">Playwright</text>
+    </g>
+  </g>
+
+  <!-- Row 1: Web, Backend & Cloud -->
+  <g transform="translate(46, 232)">
+    <rect x="0" y="0" width="116" height="32" rx="8" fill="#14122b" stroke="#252247"/>
+    <text x="58" y="20" text-anchor="middle" class="st-mono" font-size="11.5" fill="#f4f6fb">HTML5 / CSS3</text>
+
+    <rect x="128" y="0" width="112" height="32" rx="8" fill="#14122b" stroke="#252247"/>
+    <text x="184" y="20" text-anchor="middle" class="st-mono" font-size="11.5" fill="#f4f6fb">Firebase</text>
+
+    <rect x="252" y="0" width="112" height="32" rx="8" fill="#14122b" stroke="#252247"/>
+    <text x="308" y="20" text-anchor="middle" class="st-mono" font-size="11.5" fill="#f4f6fb">Supabase</text>
+
+    <rect x="376" y="0" width="122" height="32" rx="8" fill="#14122b" stroke="#252247"/>
+    <text x="437" y="20" text-anchor="middle" class="st-mono" font-size="11.5" fill="#f4f6fb">OpenRouter AI</text>
+
+    <rect x="510" y="0" width="112" height="32" rx="8" fill="#14122b" stroke="#252247"/>
+    <text x="566" y="20" text-anchor="middle" class="st-mono" font-size="11.5" fill="#f4f6fb">ImageKit.io</text>
+
+    <rect x="634" y="0" width="114" height="32" rx="8" fill="#14122b" stroke="#252247"/>
+    <text x="691" y="20" text-anchor="middle" class="st-mono" font-size="11.5" fill="#f4f6fb">PWA Offline</text>
+  </g>
+
+  <!-- Row 2: Cybersecurity & DevOps -->
+  <g transform="translate(88, 276)">
+    <rect x="0" y="0" width="154" height="32" rx="8" fill="#181226" stroke="#ff4f8b" stroke-opacity="0.45"/>
+    <text x="77" y="20" text-anchor="middle" class="st-mono" font-size="11.5" fill="#ff4f8b">Ethical Hacking</text>
+
+    <rect x="168" y="0" width="154" height="32" rx="8" fill="#181226" stroke="#ff4f8b" stroke-opacity="0.45"/>
+    <text x="245" y="20" text-anchor="middle" class="st-mono" font-size="11.5" fill="#ff4f8b">RBAC &amp; OTP Auth</text>
+
+    <rect x="336" y="0" width="154" height="32" rx="8" fill="#14122b" stroke="#2bd9ff" stroke-opacity="0.45"/>
+    <text x="413" y="20" text-anchor="middle" class="st-mono" font-size="11.5" fill="#2bd9ff">reCAPTCHA &amp; CORS</text>
+
+    <rect x="504" y="0" width="160" height="32" rx="8" fill="#14122b" stroke="#2bd9ff" stroke-opacity="0.45"/>
+    <text x="584" y="20" text-anchor="middle" class="st-mono" font-size="11.5" fill="#2bd9ff">Git / GitHub CI</text>
+  </g>
+</svg>
